@@ -1,6 +1,6 @@
 {
     "name":  "Kinhaus Room Node OV-2 voice (ESP32-S3)",
-    "version":  "1.4.5-beta6",
+    "version":  "1.4.5-beta7",
     "home_assistant_domain":  "esphome",
     "new_install_prompt_erase":  false,
     "builds":  [
@@ -8,8 +8,8 @@
                        "chipFamily":  "ESP32-S3",
                        "ota":  {
                                    "path":  "https://acewood619.github.io/kinhaus-firmware/ov-2/beta/firmware.ota.bin",
-                                   "md5":  "44bfc7bb43db800da7538a6e6056b137",
-                                   "summary":  "Stability: the firmware update check can no longer freeze the node (10 s network timeout, watchdog held off during downloads), runs every 6 hours instead of hourly, and is skipped while memory is low, so a low-memory moment can\u0027t wedge Wi-Fi. Plus beta5: on-node Alarm and Battery fitted setting.",
+                                   "md5":  "821d963696a3e8e01211319fad8db94e",
+                                   "summary":  "Louder: the speaker now starts at full volume, and a battery or battery-saver volume cap is undone automatically as soon as the node is back on USB power (the living-room node had been stuck at 35 % for a week). Plus beta6: update checks can\u0027t freeze the node, every 6 h, skipped on low memory.",
                                    "release_url":  "https://acewood619.github.io/kinhaus-firmware/#ov-2"
                                },
                        "parts":  [
