@@ -1,23 +1,23 @@
 {
-  "name": "Kinhaus Room Node OV-2 voice (ESP32-S3)",
-  "version": "1.4.5-beta5",
-  "home_assistant_domain": "esphome",
-  "new_install_prompt_erase": false,
-  "builds": [
-    {
-      "chipFamily": "ESP32-S3",
-      "ota": {
-        "path": "https://acewood619.github.io/kinhaus-firmware/ov-2/beta/firmware.ota.bin",
-        "md5": "be0effa3285480dddf0e7f74ac31729c",
-        "summary": "New: an Alarm stored on the node (Alarm + Alarm time) that rings from the node's own clock even if Home Assistant is down, and a 'Battery' setting (Fitted / No battery fitted) so a USB-only node stops showing a fake 100 %. Plus beta3-4: Last crash, Power status, honest battery %, plug/unplug halo cue, safer empty-battery shutdown, Room comfort, battery saver, pinhole reset.",
-        "release_url": "https://acewood619.github.io/kinhaus-firmware/#ov-2"
-      },
-      "parts": [
-        {
-          "path": "https://acewood619.github.io/kinhaus-firmware/ov-2/beta/firmware.factory.bin",
-          "offset": 0
-        }
-      ]
-    }
-  ]
+    "name":  "Kinhaus Room Node OV-2 voice (ESP32-S3)",
+    "version":  "1.4.5-beta6",
+    "home_assistant_domain":  "esphome",
+    "new_install_prompt_erase":  false,
+    "builds":  [
+                   {
+                       "chipFamily":  "ESP32-S3",
+                       "ota":  {
+                                   "path":  "https://acewood619.github.io/kinhaus-firmware/ov-2/beta/firmware.ota.bin",
+                                   "md5":  "44bfc7bb43db800da7538a6e6056b137",
+                                   "summary":  "Stability: the firmware update check can no longer freeze the node (10 s network timeout, watchdog held off during downloads), runs every 6 hours instead of hourly, and is skipped while memory is low, so a low-memory moment can\u0027t wedge Wi-Fi. Plus beta5: on-node Alarm and Battery fitted setting.",
+                                   "release_url":  "https://acewood619.github.io/kinhaus-firmware/#ov-2"
+                               },
+                       "parts":  [
+                                     {
+                                         "path":  "https://acewood619.github.io/kinhaus-firmware/ov-2/beta/firmware.factory.bin",
+                                         "offset":  0
+                                     }
+                                 ]
+                   }
+               ]
 }
