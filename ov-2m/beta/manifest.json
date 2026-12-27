@@ -1,6 +1,6 @@
 {
     "name": "Kinhaus Room Node OV-2M voice (XIAO ESP32-S3, modules)",
-    "version": "1.5.0-beta13",
+    "version": "1.5.0-beta14",
     "home_assistant_domain": "esphome",
     "new_install_prompt_erase": false,
     "builds": [
@@ -8,8 +8,8 @@
             "chipFamily": "ESP32-S3",
             "ota": {
                 "path": "https://acewood619.github.io/kinhaus-firmware/ov-2m/beta/firmware.ota.bin",
-                "md5": "5079e56977350acd330c5e53597ffc82",
-                "summary": "Audio: removes the beta11 wake chime and restores the beta10 audio pipeline, so listening starts right after the wake word. Keeps the beta12 Wi-Fi self-recovery.",
+                "md5": "3591c338235370673bac5ea6e7ff9aac",
+                "summary": "Diagnostics: adds an Audio Loopback Test button and updates over the encrypted Home Assistant connection. Otherwise the same as beta13.",
                 "release_url": "https://acewood619.github.io/kinhaus-firmware/#ov-2m"
             },
             "parts": [
