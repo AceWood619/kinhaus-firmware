@@ -1,6 +1,6 @@
 {
     "name": "Kinhaus Room Node OV-2M voice (XIAO ESP32-S3, modules)",
-    "version": "1.5.0-beta12",
+    "version": "1.5.0-beta13",
     "home_assistant_domain": "esphome",
     "new_install_prompt_erase": false,
     "builds": [
@@ -8,8 +8,8 @@
             "chipFamily": "ESP32-S3",
             "ota": {
                 "path": "https://acewood619.github.io/kinhaus-firmware/ov-2m/beta/firmware.ota.bin",
-                "md5": "5ad85efe13861abef19a6461a2f92181",
-                "summary": "Wi-Fi self-recovery: if both Home Assistant and the router stop answering, the node restarts after about 3 minutes (was about 30) and tries that access point last. Does not restart when only Home Assistant is down. Includes beta11 wake chime and beta10 update-check stability.",
+                "md5": "5079e56977350acd330c5e53597ffc82",
+                "summary": "Audio: removes the beta11 wake chime and restores the beta10 audio pipeline, so listening starts right after the wake word. Keeps the beta12 Wi-Fi self-recovery.",
                 "release_url": "https://acewood619.github.io/kinhaus-firmware/#ov-2m"
             },
             "parts": [
