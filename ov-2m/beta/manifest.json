@@ -1,6 +1,6 @@
 {
     "name": "Kinhaus Room Node OV-2M voice (XIAO ESP32-S3, modules)",
-    "version": "1.5.0-beta11",
+    "version": "1.5.0-beta12",
     "home_assistant_domain": "esphome",
     "new_install_prompt_erase": false,
     "builds": [
@@ -8,8 +8,8 @@
             "chipFamily": "ESP32-S3",
             "ota": {
                 "path": "https://acewood619.github.io/kinhaus-firmware/ov-2m/beta/firmware.ota.bin",
-                "md5": "d4f169a43ea63eb99fcddab0c735cfc7",
-                "summary": "Wake chime: OV-2M now plays a short chime when it hears the wake word, before it starts listening (mic and speaker share one audio bus, so the chime plays first, then the mic opens). New \"Wake Sound\" switch turns it off. Includes beta10 update-check stability, beta9 Last crash sensor and beta8 Wi-Fi/API self-recovery + signed mesh beacons.",
+                "md5": "5ad85efe13861abef19a6461a2f92181",
+                "summary": "Wi-Fi self-recovery: if both Home Assistant and the router stop answering, the node restarts after about 3 minutes (was about 30) and tries that access point last. Does not restart when only Home Assistant is down. Includes beta11 wake chime and beta10 update-check stability.",
                 "release_url": "https://acewood619.github.io/kinhaus-firmware/#ov-2m"
             },
             "parts": [
