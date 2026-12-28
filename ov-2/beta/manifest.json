@@ -1,6 +1,6 @@
 {
     "name":  "Kinhaus Room Node OV-2 voice (ESP32-S3)",
-    "version":  "1.4.5-beta7",
+    "version":  "1.4.5-beta8",
     "home_assistant_domain":  "esphome",
     "new_install_prompt_erase":  false,
     "builds":  [
@@ -8,8 +8,8 @@
                        "chipFamily":  "ESP32-S3",
                        "ota":  {
                                    "path":  "https://acewood619.github.io/kinhaus-firmware/ov-2/beta/firmware.ota.bin",
-                                   "md5":  "821d963696a3e8e01211319fad8db94e",
-                                   "summary":  "Louder: the speaker now starts at full volume, and a battery or battery-saver volume cap is undone automatically as soon as the node is back on USB power (the living-room node had been stuck at 35 % for a week). Plus beta6: update checks can\u0027t freeze the node, every 6 h, skipped on low memory.",
+                                   "md5":  "6dd9bf465e914b3cb59db24cfa43a6ad",
+                                   "summary":  "beta8 (Grok): barge-in - the wake word keeps listening while Jarvis talks or an announcement plays, and Hey Jarvis mid-reply cuts the reply and listens. Richer halo: night floor raised (was 8 %), new Aurora Flow, Comet Orbit, Presence Pulse, Ember Glow effects.",
                                    "release_url":  "https://acewood619.github.io/kinhaus-firmware/#ov-2"
                                },
                        "parts":  [
